@@ -1,0 +1,100 @@
+{
+  "success": true,
+  "data": {
+    "results": [
+      {
+        "reviewData": {
+          "questionsReviewed": 0,
+          "answersChanged": 0,
+          "timePerQuestion": []
+        },
+        "analytics": {
+          "correctAnswers": 0,
+          "incorrectAnswers": 0,
+          "unattempted": 0,
+          "accuracy": 0,
+          "averageTimePerQuestion": 0
+        },
+        "_id": "69cdf40ccc3c46b01eb51bae",
+        "exam": null,
+        "student": "69cca5f2a5e80ac0b41c24b6",
+        "answers": [
+          {
+            "question": "69cdf350760eb984e4a9e88c",
+            "selectedAnswer": 3,
+            "isCorrect": true,
+            "marksObtained": 5,
+            "timeSpent": 0,
+            "_id": "69cdf7896b1e39ca16b4a724",
+            "attemptedAt": "2026-04-02T04:58:49.234Z"
+          },
+          {
+            "question": "69cdf350760eb984e4a9e88d",
+            "selectedAnswer": 2,
+            "isCorrect": false,
+            "marksObtained": 0,
+            "timeSpent": 0,
+            "_id": "69cdf7896b1e39ca16b4a725",
+            "attemptedAt": "2026-04-02T04:58:49.240Z"
+          },
+          {
+            "question": "69cdf350760eb984e4a9e88c",
+            "selectedAnswer": 3,
+            "isCorrect": true,
+            "marksObtained": 5,
+            "timeSpent": 0,
+            "_id": "69cdf7f66b1e39ca16b4a7db",
+            "attemptedAt": "2026-04-02T05:00:38.079Z"
+          },
+          {
+            "question": "69cdf350760eb984e4a9e88d",
+            "selectedAnswer": 0,
+            "isCorrect": true,
+            "marksObtained": 5,
+            "timeSpent": 0,
+            "_id": "69cdf7f66b1e39ca16b4a7dc",
+            "attemptedAt": "2026-04-02T05:00:38.083Z"
+          },
+          {
+            "question": "69cdf350760eb984e4a9e88c",
+            "selectedAnswer": 3,
+            "isCorrect": true,
+            "marksObtained": 5,
+            "timeSpent": 0,
+            "_id": "69cdf89f386aa96196255f61",
+            "attemptedAt": "2026-04-02T05:03:27.679Z"
+          },
+          {
+            "question": "69cdf350760eb984e4a9e88d",
+            "selectedAnswer": 3,
+            "isCorrect": false,
+            "marksObtained": 0,
+            "timeSpent": 0,
+            "_id": "69cdf89f386aa96196255f62",
+            "attemptedAt": "2026-04-02T05:03:27.682Z"
+          }
+        ],
+        "totalMarks": 10,
+        "obtainedMarks": 5,
+        "percentage": 50,
+        "grade": "A",
+        "status": "submitted",
+        "startTime": "2026-04-02T04:43:56.124Z",
+        "timeTaken": 3,
+        "tabSwitchCount": 0,
+        "ipAddress": "::1",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+        "cheatingFlags": [],
+        "createdAt": "2026-04-02T04:43:56.130Z",
+        "updatedAt": "2026-04-02T05:03:27.703Z",
+        "__v": 3,
+        "endTime": "2026-04-02T05:03:27.695Z"
+      }
+    ],
+    "pagination": {
+      "currentPage": 1,
+      "totalPages": 1,
+      "totalResults": 1
+    }
+  }
+}
